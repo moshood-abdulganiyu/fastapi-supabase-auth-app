@@ -15,7 +15,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 
-
+COOKIE_SECURE = os.getenv("COOKIE_SECURE", "false").lower() == "true"
 
 
 @app.get("/")
@@ -120,7 +120,8 @@ def login(
 
     token = result.session.access_token
     response = RedirectResponse("/profile", status_code=303)
-    response.set_cookie("access_token", token, httponly=True)
+    # response.set_cookie("access_token", token, httponly=True)
+    response.set_cookie("access_token", token, httponly=True, secure=COOKIE_SECURE)
     return response
 
     
