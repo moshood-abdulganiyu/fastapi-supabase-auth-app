@@ -6,7 +6,7 @@ from datetime import date, datetime, timezone
 
 from pathlib import Path
 from fastapi.staticfiles import StaticFiles
-
+import os
 
 app = FastAPI()
 templates = Jinja2Templates(directory="templates")
