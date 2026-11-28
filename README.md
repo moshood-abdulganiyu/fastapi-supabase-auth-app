@@ -2,8 +2,7 @@
 
 A web app with signup, login, a protected profile page with typed fields, change password, and logout. Built with **Python + FastAPI + Supabase**.
 
-**Demo:** _add your demo link here (screen recording, or deployed URL)_
-
+**Demo:** [Live app](https://fastapi-supabase-auth-app.onrender.com/signup)
 ---
 
 ## Features
