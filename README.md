@@ -177,6 +177,8 @@ It runs 18 checks (signup, duplicate email, wrong and right login, protected rou
 - If the profile insert fails after Supabase creates the auth account, the account exists without a profile row. The user is told setup did not finish.
 - The shared Supabase client signs users in on one object. That is fine for a small project, but a larger app should use a per-request client.
 
+
 ## Author
 
-_Your name_
+**Moshood Abdulganiyu**
+Email: [abdulganiymoshood007@gmail.com](mailto:abdulganiymoshood007@gmail.com)
